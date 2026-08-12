@@ -1,0 +1,10 @@
+import numpy as np
+a=np.array([[4,5,1,2],[1,2,3,4],[3,4,5,6],[1,5,6,7],[5,6,7,8]])
+b=a.reshape(5,4)
+print(b)
+x=a.reshape(2,10)
+print(x)
+y=a.reshape((1,5,4))
+print(y)
+z=a.reshape((20))
+print(z)
